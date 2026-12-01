@@ -46,18 +46,18 @@
 Rohith-E-S@GitHub
 -----------------
 OS:       Linux (Arch)
-Kernel:   <!--kernel-->7.3.6-arch1-1<!--/kernel-->
+Kernel:   <!--kernel-->7.3.6-arch1-2<!--/kernel-->
 Shell:    bash
 WM:       Hyprland (Wayland)
 Terminal: Herdr
 
 <!--github-stats-->
-Commits (public): 799
+Commits (public): 806
 Commits (private): 145
-Pull Requests: 186
+Pull Requests: 188
 Repos: 27
-Lines of Code: { 401,984++, 87,437-- }
-Age: 1,125 days
+Lines of Code: { 406,271++, 88,362-- }
+Age: 1,127 days
 <!--/github-stats-->
 </pre></td>
   </tr>
@@ -69,8 +69,8 @@ Age: 1,125 days
 <!--languages-->
 ```
 Rust               █████████░░░░░░░░░░░   43%
-Android (Kotlin)   ███████░░░░░░░░░░░░░   35%
-JavaScript         ████░░░░░░░░░░░░░░░░   18%
+Android (Kotlin)   ███████░░░░░░░░░░░░░   36%
+JavaScript         ███░░░░░░░░░░░░░░░░░   17%
 Python             ░░░░░░░░░░░░░░░░░░░░    2%
 Other              ░░░░░░░░░░░░░░░░░░░░    2%
 ```
@@ -93,7 +93,7 @@ Other              ░░░░░░░░░░░░░░░░░░░░ 
 | [adbshare](https://github.com/Rohith-E-S/adbshare) | Browse Android phone & move files over USB/Wi-Fi via ADB, with FUSE mounts. | Rust · ★0 | 252 commits |
 | [radiothing](https://github.com/Rohith-E-S/radiothing) | Dot-matrix internet radio for Android — thousands of stations, CRT equalizer, no ads. | Kotlin · ★1 | 170 commits |
 | [CivicResolve](https://github.com/Rohith-E-S/CivicResolve) | Civic complaint platform — React web + Kotlin Android + Express/MongoDB, real-time updates. | JavaScript · ★0 | 117 commits |
-| [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) | Edge gestures for Xiaomi HyperOS so you can keep your favourite launcher. | Kotlin · ★9 | 67 commits |
+| [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) | Edge gestures for Xiaomi HyperOS so you can keep your favourite launcher. | Kotlin · ★10 | 78 commits |
 | [CircleToSearch-desktop](https://github.com/Rohith-E-S/CircleToSearch-desktop) | Circle to Search for Linux & Windows — drag to select, instant visual search. | Rust · ★0 | 36 commits |
 | [DotDesktop](https://github.com/Rohith-E-S/DotDesktop) | Keyboard-first editor for Linux `.desktop` entries — fix Wayland/X11 per app, safely. | Rust · ★0 | 35 commits |
 <!--/featured-->
