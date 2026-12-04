@@ -52,12 +52,12 @@ WM:       Hyprland (Wayland)
 Terminal: Herdr
 
 <!--github-stats-->
-Commits (public): 814
+Commits (public): 828
 Commits (private): 145
-Pull Requests: 191
-Repos: 27
-Lines of Code: { 406,307++, 88,418-- }
-Age: 1,128 days
+Pull Requests: 197
+Repos: 28
+Lines of Code: { 424,265++, 92,003-- }
+Age: 1,129 days
 <!--/github-stats-->
 </pre></td>
   </tr>
@@ -93,9 +93,9 @@ Other              ░░░░░░░░░░░░░░░░░░░░ 
 | [adbshare](https://github.com/Rohith-E-S/adbshare) | Browse Android phone & move files over USB/Wi-Fi via ADB, with FUSE mounts. | Rust · ★0 | 252 commits |
 | [radiothing](https://github.com/Rohith-E-S/radiothing) | Dot-matrix internet radio for Android — thousands of stations, CRT equalizer, no ads. | Kotlin · ★1 | 170 commits |
 | [CivicResolve](https://github.com/Rohith-E-S/CivicResolve) | Civic complaint platform — React web + Kotlin Android + Express/MongoDB, real-time updates. | JavaScript · ★0 | 117 commits |
-| [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) | Edge gestures for Xiaomi HyperOS so you can keep your favourite launcher. | Kotlin · ★12 | 80 commits |
+| [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) | Edge gestures for Xiaomi HyperOS so you can keep your favourite launcher. | Kotlin · ★12 | 82 commits |
 | [CircleToSearch-desktop](https://github.com/Rohith-E-S/CircleToSearch-desktop) | Circle to Search for Linux & Windows — drag to select, instant visual search. | Rust · ★0 | 36 commits |
-| [DotDesktop](https://github.com/Rohith-E-S/DotDesktop) | Keyboard-first editor for Linux `.desktop` entries — fix Wayland/X11 per app, safely. | Rust · ★0 | 33 commits |
+| [DotDesktop](https://github.com/Rohith-E-S/DotDesktop) | Keyboard-first editor for Linux `.desktop` entries — fix Wayland/X11 per app, safely. | Rust · ★0 | 28 commits |
 <!--/featured-->
 
 ---
