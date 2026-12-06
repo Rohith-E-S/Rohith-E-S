@@ -52,12 +52,12 @@ WM:       Hyprland (Wayland)
 Terminal: Herdr
 
 <!--github-stats-->
-Commits (public): 839
+Commits (public): 856
 Commits (private): 145
-Pull Requests: 203
+Pull Requests: 206
 Repos: 28
-Lines of Code: { 439,091++, 93,629-- }
-Age: 1,130 days
+Lines of Code: { 445,439++, 94,719-- }
+Age: 1,131 days
 <!--/github-stats-->
 </pre></td>
   </tr>
@@ -68,8 +68,8 @@ Age: 1,130 days
 
 <!--languages-->
 ```
-Rust               █████████░░░░░░░░░░░   43%
-Android (Kotlin)   ███████░░░░░░░░░░░░░   36%
+Rust               ████████░░░░░░░░░░░░   42%
+Android (Kotlin)   ███████░░░░░░░░░░░░░   37%
 JavaScript         ███░░░░░░░░░░░░░░░░░   17%
 Python             ░░░░░░░░░░░░░░░░░░░░    2%
 Other              ░░░░░░░░░░░░░░░░░░░░    2%
@@ -93,7 +93,7 @@ Other              ░░░░░░░░░░░░░░░░░░░░ 
 | [adbshare](https://github.com/Rohith-E-S/adbshare) | Browse Android phone & move files over USB/Wi-Fi via ADB, with FUSE mounts. | Rust · ★0 | 252 commits |
 | [radiothing](https://github.com/Rohith-E-S/radiothing) | Dot-matrix internet radio for Android — thousands of stations, CRT equalizer, no ads. | Kotlin · ★1 | 170 commits |
 | [CivicResolve](https://github.com/Rohith-E-S/CivicResolve) | Civic complaint platform — React web + Kotlin Android + Express/MongoDB, real-time updates. | JavaScript · ★0 | 117 commits |
-| [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) | Edge gestures for Xiaomi HyperOS so you can keep your favourite launcher. | Kotlin · ★14 | 89 commits |
+| [HyperGesture](https://github.com/Rohith-E-S/HyperGesture) | Edge gestures for Xiaomi HyperOS so you can keep your favourite launcher. | Kotlin · ★15 | 104 commits |
 | [CircleToSearch-desktop](https://github.com/Rohith-E-S/CircleToSearch-desktop) | Circle to Search for Linux & Windows — drag to select, instant visual search. | Rust · ★0 | 36 commits |
 | [DotDesktop](https://github.com/Rohith-E-S/DotDesktop) | Keyboard-first editor for Linux `.desktop` entries — fix Wayland/X11 per app, safely. | Rust · ★0 | 28 commits |
 <!--/featured-->
